@@ -10,7 +10,7 @@ void main()
         for(j=1;j<=i;j++)
         {
 
-            printf("%d",i);
+            printf("*");
         }
         printf("\n");
     }

@@ -13,6 +13,6 @@ enum Days{
 void main()
 {
     enum Days d;
-    d=friday;
+    d=monday;
     printf("\nd = %d", d);
 }
