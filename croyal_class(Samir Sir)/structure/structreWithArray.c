@@ -7,7 +7,7 @@ struct Employee
     int increments[2];
     int totalIncremnt;
     int baseSalary;
-} e[2];
+}e[2];
 
 void getEmployeeDetails()
 {
